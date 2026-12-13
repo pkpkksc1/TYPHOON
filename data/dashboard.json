@@ -2,19 +2,19 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.4.2-CURRENT-DISTANCE-FLIGHT5-API-USAGE",
-  "generated_at_utc": "2026-12-13T01:30:57.342574+00:00",
+  "generated_at_utc": "2026-12-13T08:56:25.759891+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:52:28.709402+00:00",
     "weather": "2026-09-03T23:57:54.437189+00:00",
-    "risk": "2026-12-12T11:54:38.854875+00:00",
-    "flights": "2026-12-12T10:50:59.474427+00:00"
+    "risk": "2026-12-13T04:46:23.189491+00:00",
+    "flights": "2026-12-13T08:56:25.702458+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": null,
     "jma_updated_at_utc": "2026-11-12T02:52:28.709402+00:00",
     "weather_updated_at_utc": "2026-09-03T23:57:54.437189+00:00",
     "impact_updated_at_utc": "2026-09-03T23:57:53.122216+00:00",
-    "risk_updated_at_utc": "2026-12-12T11:54:38.854875+00:00",
+    "risk_updated_at_utc": "2026-12-13T04:46:23.189491+00:00",
     "risk_version": "6.7-DESTINATION-CURRENT-WEATHER"
   },
   "typhoon": {},
@@ -272,27 +272,27 @@
       "flight_iata": "KE335",
       "route": "ICN → PVG",
       "status": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "도착 완료"
+        "level": "NO_DATA",
+        "emoji": "⚪",
+        "label_ko": "조회 결과 없음"
       },
       "departure": {
-        "scheduled_local": "2026-12-11T01:50:00+09:00",
-        "estimated_local": "2026-12-11T01:50:00+09:00",
-        "actual_local": "2026-12-11T02:02:00+09:00",
-        "display_time_local": "2026-12-11 02:02",
-        "display_label_ko": "실제 출발",
-        "delay_minutes": 12,
-        "timezone_label_ko": "한국시간"
+        "scheduled_local": null,
+        "estimated_local": null,
+        "actual_local": null,
+        "display_time_local": null,
+        "display_label_ko": "예정 출발",
+        "delay_minutes": null,
+        "timezone_label_ko": null
       },
       "arrival": {
-        "scheduled_local": "2026-12-11T03:05:00+08:00",
-        "estimated_local": "2026-12-11T02:43:00+08:00",
-        "actual_local": "2026-12-11T02:45:00+08:00",
-        "display_time_local": "2026-12-11 02:45",
-        "display_label_ko": "실제 도착",
-        "delay_minutes": -20,
-        "timezone_label_ko": "중국시간"
+        "scheduled_local": null,
+        "estimated_local": null,
+        "actual_local": null,
+        "display_time_local": null,
+        "display_label_ko": "예정 도착",
+        "delay_minutes": null,
+        "timezone_label_ko": null
       }
     },
     {
@@ -381,10 +381,10 @@
     "provider": "Aviationstack",
     "counter_type": "dashboard_local",
     "period": "2026-12",
-    "monthly_requests": 55,
+    "monthly_requests": 60,
     "monthly_limit": 100,
     "last_run_requests": 5,
-    "last_fetch_at_utc": "2026-12-12T10:50:59.474427+00:00",
+    "last_fetch_at_utc": "2026-12-13T08:56:25.702458+00:00",
     "tracking_started_at_utc": "2026-12-02T16:31:20.320071+00:00"
   },
   "attribution": [
