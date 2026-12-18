@@ -2,12 +2,12 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.4.2-CURRENT-DISTANCE-FLIGHT5-API-USAGE",
-  "generated_at_utc": "2026-12-18T23:51:43.913736+00:00",
+  "generated_at_utc": "2026-12-18T23:59:57.552288+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:52:28.709402+00:00",
     "weather": "2026-09-03T23:57:54.437189+00:00",
     "risk": "2026-12-18T22:57:37.487412+00:00",
-    "flights": "2026-12-18T00:03:30.201292+00:00"
+    "flights": "2026-12-18T23:59:57.469684+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": null,
@@ -245,26 +245,26 @@
       "flight_iata": "KE249",
       "route": "ICN → PVG",
       "status": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "도착 완료"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "운항 중"
       },
       "departure": {
-        "scheduled_local": "2026-12-17T02:00:00+09:00",
-        "estimated_local": "2026-12-17T02:00:00+09:00",
-        "actual_local": "2026-12-17T02:22:00+09:00",
-        "display_time_local": "2026-12-17 02:22",
+        "scheduled_local": "2026-12-19T02:00:00+09:00",
+        "estimated_local": "2026-12-19T02:00:00+09:00",
+        "actual_local": "2026-12-19T02:03:00+09:00",
+        "display_time_local": "2026-12-19 02:03",
         "display_label_ko": "실제 출발",
-        "delay_minutes": 22,
+        "delay_minutes": 3,
         "timezone_label_ko": "한국시간"
       },
       "arrival": {
-        "scheduled_local": "2026-12-17T03:10:00+08:00",
-        "estimated_local": "2026-12-17T03:01:00+08:00",
-        "actual_local": "2026-12-17T03:00:00+08:00",
-        "display_time_local": "2026-12-17 03:00",
+        "scheduled_local": "2026-12-19T03:10:00+08:00",
+        "estimated_local": "2026-12-19T02:45:00+08:00",
+        "actual_local": "2026-12-19T02:46:00+08:00",
+        "display_time_local": "2026-12-19 02:46",
         "display_label_ko": "실제 도착",
-        "delay_minutes": -10,
+        "delay_minutes": -24,
         "timezone_label_ko": "중국시간"
       }
     },
@@ -326,9 +326,9 @@
       "flight_iata": "KJ948",
       "route": "PVG → ICN",
       "status": {
-        "level": "YELLOW",
-        "emoji": "🟡",
-        "label_ko": "운항 중"
+        "level": "GREEN",
+        "emoji": "🟢",
+        "label_ko": "도착 완료"
       },
       "departure": {
         "scheduled_local": "2026-12-18T03:25:00+08:00",
@@ -341,7 +341,7 @@
       },
       "arrival": {
         "scheduled_local": "2026-12-18T06:25:00+09:00",
-        "estimated_local": "2026-12-18T06:14:00+09:00",
+        "estimated_local": "2026-12-18T06:18:00+09:00",
         "actual_local": "2026-12-18T06:20:00+09:00",
         "display_time_local": "2026-12-18 06:20",
         "display_label_ko": "실제 도착",
@@ -381,10 +381,10 @@
     "provider": "Aviationstack",
     "counter_type": "dashboard_local",
     "period": "2026-12",
-    "monthly_requests": 85,
+    "monthly_requests": 90,
     "monthly_limit": 100,
     "last_run_requests": 5,
-    "last_fetch_at_utc": "2026-12-18T00:03:30.201292+00:00",
+    "last_fetch_at_utc": "2026-12-18T23:59:57.469684+00:00",
     "tracking_started_at_utc": "2026-12-02T16:31:20.320071+00:00"
   },
   "attribution": [
