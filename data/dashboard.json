@@ -2,19 +2,19 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.4.2-CURRENT-DISTANCE-FLIGHT5-API-USAGE",
-  "generated_at_utc": "2027-01-01T21:48:13.501159+00:00",
+  "generated_at_utc": "2027-01-02T01:45:56.466012+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:52:28.709402+00:00",
     "weather": "2026-09-03T23:57:54.437189+00:00",
-    "risk": "2027-01-01T17:38:16.332102+00:00",
-    "flights": "2026-12-21T00:03:00.796780+00:00"
+    "risk": "2027-01-01T23:56:04.263805+00:00",
+    "flights": "2027-01-02T01:45:56.216492+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": null,
     "jma_updated_at_utc": "2026-11-12T02:52:28.709402+00:00",
     "weather_updated_at_utc": "2026-09-03T23:57:54.437189+00:00",
     "impact_updated_at_utc": "2026-09-03T23:57:53.122216+00:00",
-    "risk_updated_at_utc": "2027-01-01T17:38:16.332102+00:00",
+    "risk_updated_at_utc": "2027-01-01T23:56:04.263805+00:00",
     "risk_version": "6.7-DESTINATION-CURRENT-WEATHER"
   },
   "typhoon": {},
@@ -245,26 +245,26 @@
       "flight_iata": "KE249",
       "route": "ICN → PVG",
       "status": {
-        "level": "YELLOW",
-        "emoji": "🟡",
-        "label_ko": "도착 확인 대기"
+        "level": "GREEN",
+        "emoji": "🟢",
+        "label_ko": "도착 완료"
       },
       "departure": {
-        "scheduled_local": "2026-12-21T02:00:00+09:00",
-        "estimated_local": "2026-12-21T02:00:00+09:00",
-        "actual_local": "2026-12-21T04:48:00+09:00",
-        "display_time_local": "2026-12-21 04:48",
+        "scheduled_local": "2027-01-02T02:00:00+09:00",
+        "estimated_local": "2027-01-02T02:00:00+09:00",
+        "actual_local": "2027-01-02T02:19:00+09:00",
+        "display_time_local": "2027-01-02 02:19",
         "display_label_ko": "실제 출발",
-        "delay_minutes": 168,
+        "delay_minutes": 19,
         "timezone_label_ko": "한국시간"
       },
       "arrival": {
-        "scheduled_local": "2026-12-21T03:10:00+08:00",
-        "estimated_local": "2026-12-21T05:22:00+08:00",
-        "actual_local": null,
-        "display_time_local": "2026-12-21 05:22",
-        "display_label_ko": "예상 도착",
-        "delay_minutes": 132,
+        "scheduled_local": "2027-01-02T03:10:00+08:00",
+        "estimated_local": "2027-01-02T02:58:00+08:00",
+        "actual_local": "2027-01-02T03:00:00+08:00",
+        "display_time_local": "2027-01-02 03:00",
+        "display_label_ko": "실제 도착",
+        "delay_minutes": -10,
         "timezone_label_ko": "중국시간"
       }
     },
@@ -272,27 +272,27 @@
       "flight_iata": "KE335",
       "route": "ICN → PVG",
       "status": {
-        "level": "NO_DATA",
-        "emoji": "⚪",
-        "label_ko": "조회 결과 없음"
+        "level": "GREEN",
+        "emoji": "🟢",
+        "label_ko": "도착 완료"
       },
       "departure": {
-        "scheduled_local": null,
-        "estimated_local": null,
-        "actual_local": null,
-        "display_time_local": null,
-        "display_label_ko": "예정 출발",
-        "delay_minutes": null,
-        "timezone_label_ko": null
+        "scheduled_local": "2027-01-01T01:50:00+09:00",
+        "estimated_local": "2027-01-01T01:50:00+09:00",
+        "actual_local": "2027-01-01T02:07:00+09:00",
+        "display_time_local": "2027-01-01 02:07",
+        "display_label_ko": "실제 출발",
+        "delay_minutes": 17,
+        "timezone_label_ko": "한국시간"
       },
       "arrival": {
-        "scheduled_local": null,
-        "estimated_local": null,
-        "actual_local": null,
-        "display_time_local": null,
-        "display_label_ko": "예정 도착",
-        "delay_minutes": null,
-        "timezone_label_ko": null
+        "scheduled_local": "2027-01-01T03:05:00+08:00",
+        "estimated_local": "2027-01-01T02:47:00+08:00",
+        "actual_local": "2027-01-01T02:46:00+08:00",
+        "display_time_local": "2027-01-01 02:46",
+        "display_label_ko": "실제 도착",
+        "delay_minutes": -19,
+        "timezone_label_ko": "중국시간"
       }
     },
     {
@@ -326,26 +326,26 @@
       "flight_iata": "KJ948",
       "route": "PVG → ICN",
       "status": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "도착 완료"
+        "level": "BLUE",
+        "emoji": "🔵",
+        "label_ko": "출발 예정"
       },
       "departure": {
-        "scheduled_local": "2026-12-20T03:25:00+08:00",
-        "estimated_local": "2026-12-20T03:25:00+08:00",
-        "actual_local": "2026-12-20T04:11:00+08:00",
-        "display_time_local": "2026-12-20 04:11",
-        "display_label_ko": "실제 출발",
-        "delay_minutes": 46,
+        "scheduled_local": "2027-01-01T03:25:00+08:00",
+        "estimated_local": "2027-01-01T03:25:00+08:00",
+        "actual_local": null,
+        "display_time_local": "2027-01-01 03:25",
+        "display_label_ko": "예상 출발",
+        "delay_minutes": 0,
         "timezone_label_ko": "중국시간"
       },
       "arrival": {
-        "scheduled_local": "2026-12-20T06:25:00+09:00",
-        "estimated_local": "2026-12-20T06:37:00+09:00",
-        "actual_local": "2026-12-20T06:36:00+09:00",
-        "display_time_local": "2026-12-20 06:36",
-        "display_label_ko": "실제 도착",
-        "delay_minutes": 11,
+        "scheduled_local": "2027-01-01T06:25:00+09:00",
+        "estimated_local": null,
+        "actual_local": null,
+        "display_time_local": "2027-01-01 06:25",
+        "display_label_ko": "예정 도착",
+        "delay_minutes": null,
         "timezone_label_ko": "한국시간"
       }
     },
@@ -353,26 +353,26 @@
       "flight_iata": "KJ988",
       "route": "PVG → ICN",
       "status": {
-        "level": "YELLOW",
-        "emoji": "🟡",
-        "label_ko": "운항 중"
+        "level": "BLUE",
+        "emoji": "🔵",
+        "label_ko": "출발 예정"
       },
       "departure": {
-        "scheduled_local": "2026-12-21T03:25:00+08:00",
-        "estimated_local": "2026-12-21T03:25:00+08:00",
-        "actual_local": "2026-12-21T03:36:00+08:00",
-        "display_time_local": "2026-12-21 03:36",
-        "display_label_ko": "실제 출발",
-        "delay_minutes": 11,
+        "scheduled_local": "2027-01-01T16:55:00+08:00",
+        "estimated_local": "2027-01-01T16:55:00+08:00",
+        "actual_local": null,
+        "display_time_local": "2027-01-01 16:55",
+        "display_label_ko": "예상 출발",
+        "delay_minutes": 0,
         "timezone_label_ko": "중국시간"
       },
       "arrival": {
-        "scheduled_local": "2026-12-21T06:25:00+09:00",
-        "estimated_local": "2026-12-21T06:00:00+09:00",
-        "actual_local": "2026-12-21T05:57:00+09:00",
-        "display_time_local": "2026-12-21 05:57",
-        "display_label_ko": "실제 도착",
-        "delay_minutes": -28,
+        "scheduled_local": "2027-01-01T19:55:00+09:00",
+        "estimated_local": null,
+        "actual_local": null,
+        "display_time_local": "2027-01-01 19:55",
+        "display_label_ko": "예정 도착",
+        "delay_minutes": null,
         "timezone_label_ko": "한국시간"
       }
     }
@@ -380,12 +380,12 @@
   "aviationstack_usage": {
     "provider": "Aviationstack",
     "counter_type": "dashboard_local",
-    "period": "2026-12",
-    "monthly_requests": 100,
+    "period": "2027-01",
+    "monthly_requests": 5,
     "monthly_limit": 100,
     "last_run_requests": 5,
-    "last_fetch_at_utc": "2026-12-21T00:03:00.796780+00:00",
-    "tracking_started_at_utc": "2026-12-02T16:31:20.320071+00:00"
+    "last_fetch_at_utc": "2027-01-02T01:45:56.216492+00:00",
+    "tracking_started_at_utc": "2027-01-02T01:45:55.202245+00:00"
   },
   "attribution": [
     "Japan Meteorological Agency (JMA)",
